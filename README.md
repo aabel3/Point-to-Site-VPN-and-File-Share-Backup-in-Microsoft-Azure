@@ -35,7 +35,7 @@ Point-to-Site-VPN-and-File-Share-Backup-in-Microsoft-Azure/
 ├── README.md
 ├── .gitignore
 ├── demo/
-│   └── README.md                     # demo script; place the recording here
+│   └── p2s-file-share-backup-demo.mp4   # walkthrough recording
 ├── docs/
 │   ├── images/topology.svg
 │   ├── topology.md               # resources, addressing, SKUs and naming
