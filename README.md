@@ -134,7 +134,7 @@ Result: 6 passed, 0 failed
 
 ## 🎬 Demo
 
-A walkthrough of the finished environment is recorded from the script in [demo/README.md](demo/README.md). Add the recording to that folder (for example `demo/p2s-file-share-backup-demo.mp4`) and link it here.
+A recorded walkthrough of the finished environment is in [demo/p2s-file-share-backup-demo.mp4](demo/p2s-file-share-backup-demo.mp4).
 
 ---
 
